@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tectellion homepage preview</title>
+<meta name="claude:search" content="Homepage preview for Tectellion, a premium software development company with a team of five. On a deep ink page, ten jewel-coloured strands of dots twist into one rope, then rearrange into a working team builder where visitors pick people and a length and see the monthly price fall as either grows. Further down are twelve services, a full technology list, live speed results and an academy. Also known as an agency landing page or website mock-up.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tectellion is a software development company of five specialists for web, mobile, AI, cloud and data. Add one developer, hire a dedicated team, or hand over the full project.">
+<style>
+@font-face{font-family:Any;src:url(data:font/woff2;base64,__FONT__) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:block}
+:root{color-scheme:dark;   /* one palette in both themes: jewels on deep ink, with one pearl field and one sapphire field */
+  --bg:#0f0a2c;--ink:#f7f4ff;--soft:#b9b1de;--line:#3a3168;--slab:#080519;--pearl:#f5f2fb;--night:#140d3a;
+  --c0:#f7f4ff;--c1:#f6a79f;--c2:#3fd8c6;--c3:#5ab8ff;--c4:#f2304f;--c5:#ffb422;--c6:#3a68ff;--c7:#dd35a2;--c8:#8c50ff;--c9:#12b981}
+*{box-sizing:border-box;min-width:0}
+:root{--out:cubic-bezier(.16,1,.3,1);--inout:cubic-bezier(.6,0,.1,1)}   /* two curves for every movement on the page */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;position:relative;background:var(--bg);color:var(--ink);font:420 1.0625rem/1.55 Any,"Arial Narrow",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2{font-weight:660;font-stretch:78%;letter-spacing:-.022em;line-height:.96;text-wrap:balance}
+h1{font-size:clamp(2.6rem,min(.6rem + 5.7vw,11.4svh),6.9rem)}
+h1 span{display:inline-block}
+h2{font-size:clamp(2.3rem,1.4rem + 3.4vw,4.6rem)}
+h3{font-weight:660;font-stretch:88%;font-size:1.6rem;line-height:1.1;letter-spacing:-.01em}
+p{max-width:36em;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:.08em}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--c6);outline-offset:4px;border-radius:6px}
+#stage{position:absolute;inset:0;overflow:hidden;overflow:clip;pointer-events:none;z-index:0;display:none}
+.gl #stage{display:block}
+#sky{position:absolute;left:0;top:0;width:100%;height:124vh;height:124lvh;will-change:transform}
+@media(pointer:coarse){#sky{height:150vh;height:150lvh}}
+.calm #sky{height:100vh;height:100lvh}
+.edge{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:clamp(4.5rem,10.5vw,9rem);pointer-events:none;color:var(--field)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+header,section,footer{position:relative;z-index:1}
+.gl :is(.hero,#team,#ways,#people,#start) :is(h1,h2,h3,p:not(.mega),span,li,legend){-webkit-text-stroke:.36em var(--bg);paint-order:stroke;stroke-linejoin:round}
+.gl :is(.hero,#team) .btn,.gl .len label{-webkit-text-stroke:0}
+.gl :is(.hero,#team,#ways,#people,#start) :is(h1,h1 span,h2){-webkit-text-stroke-width:.12em}
+h1 span{position:relative;z-index:1}h1 span:first-child{z-index:3}h1 span:nth-child(2){z-index:2}
+.gl #team :is(.sum,.sum span,.rates span){-webkit-text-stroke:0}
+.wrap{width:min(100% - 2.5rem,80rem);margin-inline:auto}
+
+header{display:flex;align-items:center;gap:clamp(.75rem,3vw,2rem);padding-block:1.25rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-stretch:96%;font-size:1.5rem;letter-spacing:-.02em;text-decoration:none;margin-inline-end:auto;min-height:44px}
+.logo svg{width:2.1rem;height:auto;flex:none}
+nav{display:flex;gap:1.75rem}
+nav a{text-decoration:none;padding-block:.65rem}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.5rem 1.5rem;border:0;border-radius:1rem;corner-shape:squircle;background:var(--ink);color:var(--bg);font-weight:600;font-stretch:96%;cursor:pointer;text-decoration:none;transition:border-radius .6s var(--out),scale .5s var(--out)}
+.btn:hover{border-radius:2rem}
+.btn:active{scale:.96;transition-duration:.6s,.12s}
+header .btn{white-space:nowrap;min-height:2.75rem;padding-inline:1.1rem;border-radius:.85rem}
+
+.hero{min-height:calc(100svh - 5.25rem);display:grid;align-content:end;padding-block:44svh clamp(2rem,6svh,4rem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,20rem);gap:1.5rem 3rem;align-items:end}
+.hero p{font-size:1.1875rem}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;margin-top:1.5rem}
+.acts a:not(.btn){padding-block:.7rem}
+
+section:not(.hero){padding-block:clamp(5rem,11vw,9.5rem)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,23rem);gap:1.25rem 4rem;align-items:end;margin-bottom:clamp(2.5rem,5vw,4.5rem)}
+
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:3.5rem 5rem;align-items:center}
+.tri{display:grid;gap:clamp(.35rem,1vw,.9rem);justify-items:center;--d:clamp(5rem,8.6vw,8rem)}
+.tri div{display:flex;gap:clamp(.5rem,1.6vw,1.6rem)}
+.r{width:calc(var(--d) + .6rem);padding:0;background:none;border:0;cursor:pointer;display:grid;justify-items:center;gap:.35rem;font-weight:560;font-size:.9375rem;line-height:1.2;transition:color .5s;-webkit-tap-highlight-color:transparent}
+.disc{display:block;border-radius:50%;background:linear-gradient(153deg,var(--c) 61%,var(--k) 61%);width:var(--d);aspect-ratio:1;}
+.r[aria-pressed=false] .disc{background:none;border:calc(var(--d)*.09) solid var(--c)}
+.r[aria-pressed=false]{color:var(--soft)}
+.r:hover span{text-decoration:underline;text-underline-offset:.2em}
+.gl:not(.still) :is(.disc,.wk){visibility:hidden}
+.plan{display:grid;gap:1.5rem}
+.plan .acts{margin:0}
+.len{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem}
+.len legend{float:left;padding:0}
+.seg{position:relative;border:2px solid var(--ink);border-radius:1rem;corner-shape:squircle;overflow:hidden}
+.seg div{display:flex}
+.pill{position:absolute;left:0;top:0;background:var(--ink);opacity:0;pointer-events:none;transition:transform .65s var(--out),width .65s var(--out),opacity .35s}
+.len label{position:relative;display:grid;place-items:center;min-width:3.4rem;min-height:2.75rem;cursor:pointer;font-weight:600;transition:color .35s}
+.len input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.len label:has(:checked){color:var(--bg)}
+.len label:has(:focus-visible){outline:3px solid var(--c6);outline-offset:-5px;border-radius:.8rem}
+.sets{display:flex;flex-wrap:wrap;gap:1rem 2rem}
+.rows{display:grid;grid-auto-rows:1.7rem}
+.rows li{display:grid;grid-template-columns:9.6rem minmax(0,1fr);align-items:center;font-size:.9375rem;line-height:1;font-weight:500;color:var(--soft);transition:color .5s}
+.rows .in{color:var(--ink)}
+.rows li:not(.in) .wk{opacity:0}
+.year{height:.95rem;position:relative}
+.year::before{content:"";position:absolute;inset:0;background:radial-gradient(circle closest-side,var(--line) 34%,transparent 40%) 0 50%/calc(100%/52) 100%;clip-path:inset(0 0 0 calc(var(--n)/52*100%));transition:clip-path .9s var(--inout)}
+.wk{display:block;height:100%;width:calc(var(--w)/52*100%);background:radial-gradient(circle closest-side,var(--c) 84%,transparent 90%) 0 50%/calc(100%/var(--w)) 100%}
+.sum{font-weight:660;font-stretch:78%;letter-spacing:-.02em;font-size:clamp(2rem,1.4rem + 2vw,3.1rem);line-height:1.15;font-variant-numeric:tabular-nums;width:fit-content;isolation:isolate;position:relative;max-width:none}
+.sum>span{display:block;white-space:nowrap}
+.sum>span>span{display:inline-block}
+#total{min-height:3.1em}
+.digit,.sign{height:1.15em;line-height:1.15;overflow:hidden;vertical-align:bottom;mask:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.sign{display:inline-block}
+:is(.digit,.sign) i{display:block;min-width:0;font-style:normal;white-space:pre;transition:transform .9s var(--out)}
+.usd .sign i{transform:translateY(-1.15em)}
+.digit{display:inline-grid;grid-template-columns:1fr;transition:grid-template-columns .6s var(--out),opacity .4s}
+.digit.off{grid-template-columns:0fr;opacity:0}
+.digit i{transform:translateY(calc(var(--n,0)*-1.15em));transition-delay:calc(var(--i)*40ms)}
+.rates{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:1.75rem 5rem;align-items:start;margin-top:clamp(3.5rem,7vw,6rem)}
+.rates p{margin-top:.6rem}
+.rates table{width:100%;table-layout:fixed;border-spacing:0;font-variant-numeric:tabular-nums}
+.rates th{font-weight:560;font-size:.9375rem;line-height:1.2;text-align:left;padding:0 .5rem .6rem}
+.rates tbody th{padding:0}
+.rates td{padding:.15rem 0}
+.rates .grid{position:relative}
+.rates .pill{border-radius:.85rem;corner-shape:squircle}
+.rates table{position:relative}
+.rates button{width:100%;min-height:3rem;padding:0 .5rem;border:0;border-radius:.85rem;corner-shape:squircle;background:none;color:var(--ink);text-align:left;font-weight:640;font-stretch:78%;font-size:clamp(1.05rem,.7rem + 1.5vw,1.9rem);line-height:1.15;letter-spacing:-.01em;cursor:pointer;transition:color .4s,background-color .4s}
+.rates button[aria-pressed=false]:hover{background:rgb(58 49 104/.7)}
+.rates button[aria-pressed=true]{color:var(--bg)}
+small,.note{font-size:.9375rem;color:var(--soft);line-height:1.45}
+
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem clamp(2rem,5vw,5rem)}
+.fig{position:relative;aspect-ratio:1/.82;margin-bottom:1.5rem}
+.fig i{position:absolute;width:19%;aspect-ratio:1;border-radius:50%;translate:-50% -50%}
+.fig .you{border:2.5px solid var(--ink);background:var(--bg)}
+.gl:not(.still) .fig .you{scale:.3;opacity:0;transition:scale .9s var(--out),opacity .5s;transition-delay:calc(var(--i)*45ms)}
+.gl:not(.still) .fig.in .you{scale:1;opacity:1}
+.ways p{margin-top:.6rem}
+.ways p+p{color:var(--soft)}
+
+.people{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2.5rem clamp(1.25rem,2.6vw,2.5rem);margin-bottom:3rem}
+.people svg{display:block;width:100%;max-width:13rem;border-radius:50%;margin-bottom:1.4rem;background:var(--c)}
+.gl:not(.still) .face{clip-path:circle(0);transition:clip-path .9s var(--inout)}
+.gl:not(.still) .face.in{clip-path:circle(50%)}
+.people h3+p{font-weight:600;margin-top:.3rem}
+.people ul{margin-top:.8rem;color:var(--soft);font-size:.9375rem;display:grid;gap:.2rem}
+
+.tech{display:grid;gap:clamp(1.75rem,3vw,2.75rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.tech>div{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:.3rem 2rem;align-items:baseline}
+.tech dt{font-weight:600}
+.tech dd{font-weight:600;font-stretch:74%;letter-spacing:-.02em;font-size:clamp(1.75rem,1.1rem + 2.3vw,3.15rem);line-height:1.12;display:flex;flex-wrap:wrap;gap:0 .6em}
+
+.offer{--field:var(--pearl);background:var(--pearl);color:var(--night);--soft:#5b5284}
+.head[id]{scroll-margin-top:4rem}
+.serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.25rem clamp(2rem,5vw,5rem);margin-bottom:clamp(5rem,10vw,8.5rem)}
+.serv p{margin-top:.45rem;color:var(--soft)}
+.speed{--field:var(--slab);background:var(--slab)}
+.speed .note{color:#c4bdea}
+.meters{display:grid;gap:clamp(2rem,4vw,3.25rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.meters li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem 2rem;align-items:end}
+.meters b{font-weight:660;font-stretch:78%;font-size:clamp(2rem,1.2rem + 3vw,4rem);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;text-align:right}
+.meters .bar{grid-column:1/-1;height:1.1rem;position:relative;margin-block:.6rem .2rem;--p:calc(100%/50)}
+.bar,.bar i{background:radial-gradient(circle closest-side,var(--f,#463b86) 70%,transparent 78%) 0 50%/var(--p) 100%}
+.bar i{position:absolute;inset:0;--f:var(--c);clip-path:inset(0 calc(100% - var(--v,0)*2%) 0 0);transition:clip-path 1.4s var(--out)}
+.wait:not(.in) .bar i{clip-path:inset(0 100% 0 0)}
+.meters .note{grid-column:1/-1;max-width:none}
+
+.acad{--field:#2b55f5;background:var(--field);color:#fff}
+.acad ul{margin-top:clamp(2.5rem,5vw,4rem)}
+.acad li{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:.2rem 2rem;align-items:baseline;padding-block:1.1rem}
+.acad h3{font-stretch:78%;font-size:clamp(1.6rem,1.1rem + 1.9vw,2.8rem)}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem clamp(2rem,5vw,5rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 1.25rem}
+.steps b{font-weight:660;font-stretch:70%;font-size:5.5rem;line-height:.8;grid-row:span 2}
+.steps p{margin-top:.5rem}
+section.end{--field:var(--bg);padding-bottom:0}
+.end .acts{margin-top:2rem}
+.mega{font-weight:800;font-stretch:100%;letter-spacing:0;line-height:1;white-space:nowrap;margin:clamp(3rem,7vw,6rem) 0 0;max-width:none;text-align:center;user-select:none}
+.gl:not(.still) .mega{color:transparent}
+footer{padding-block:2.5rem 3rem}
+footer .wrap{display:grid;gap:1.5rem}
+
+dialog{border:0;--bg:#fff;--ink:#140d3a;color-scheme:light;padding:0;width:min(100% - 2rem,34rem);background:none;color:var(--ink);overflow:visible}
+dialog::backdrop{background:rgb(5 3 18/.82)}
+#sheet{position:absolute;inset:0;z-index:-1;background:#f7f4ff;border-radius:1.75rem;corner-shape:squircle}
+#callin{padding:clamp(1.5rem,5vw,3rem)}
+dialog h2{font-size:2.6rem;margin-bottom:1rem}
+dialog p+p{margin-top:.8rem}
+dialog .btn{margin-top:1.75rem}
+
+@media(max-width:62rem){nav{display:none}}
+@media(max-width:60rem){
+  .tri{--d:clamp(4rem,22vw,8rem)}
+  .rates{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap,.head,.tool{grid-template-columns:minmax(0,1fr)}
+  .ways,.steps{grid-template-columns:minmax(0,1fr)}
+  .serv{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fig{max-width:22rem}
+  .people{grid-template-columns:minmax(0,1fr);gap:2rem}
+  .people>li{display:grid;grid-template-columns:clamp(5.5rem,26vw,9rem) minmax(0,1fr);gap:0 1.5rem;align-items:center}
+  .people svg{margin:0}
+  .tech>div,.acad li{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:30rem){
+  .hero{padding-top:42svh}
+  .hero p{font-size:1.0625rem}
+  .rows{grid-auto-rows:2.6rem}
+  .rows li{grid-template-columns:minmax(0,1fr);align-content:center;gap:.3rem}
+  .r{font-size:.875rem}
+  .serv{grid-template-columns:minmax(0,1fr);gap:1.6rem}
+}
+@media(max-width:27rem){.logo{font-size:1.15rem;gap:.4rem}.logo svg{width:1.6rem}}@media(max-width:22rem){.logo{font-size:.98rem;gap:.35rem}.logo svg{width:1.35rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before{transition:none!important}}
+@media(prefers-reduced-motion:no-preference){
+  h1 span{animation:rise 1.3s var(--out) both}
+  h1 span:nth-child(2){animation-delay:.07s}
+  h1 span:nth-child(3){animation-delay:.14s}
+  h2.wait{clip-path:inset(0 0 100%);transform:translateY(.55em)}
+  h2.in{clip-path:inset(-.2em -1em -.3em);transform:none;transition:clip-path 1.2s var(--out),transform 1.2s var(--out)}
+}
+@keyframes rise{from{clip-path:inset(0 0 82%);transform:translateY(.62em)}to{clip-path:inset(-.2em -1em -.3em)}}
+</style>
+<script>document.fonts.load("660 1em Any")</script>
+</head>
+<body>
+<div id="stage" aria-hidden="true"><canvas id="sky"></canvas></div>
+
+<header class="wrap">
+  <a class="logo" href="#top" id="top"><svg viewBox="0 0 80 72" aria-hidden="true" id="mark"></svg><span data-name>Tectellion</span></a>
+  <nav aria-label="Main">
+    <a href="#team">Pricing</a><a href="#people">Team</a><a href="#services">Services</a><a href="#technologies">Technologies</a><a href="#academy">Academy</a>
+  </nav>
+  <button class="btn" type="button" data-call>Book a call</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1><span>Software experts for</span> <span>every technology</span> <span>your product needs</span></h1>
+    <div>
+      <p>We are a software development company of five specialists who work as one team. The people you meet on the first call are the people who build your product.</p>
+      <div class="acts"><button class="btn" type="button" data-call>Book a call</button><a href="#team">Build your team</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <div class="head">
+      <h2>Build your team</h2>
+      <p>Pick the people you need and for how long. More people and more months mean a lower price for each person.</p>
+    </div>
+    <div class="tool">
+      <div class="tri" role="group" aria-label="Specialists" id="tri"></div>
+      <div class="plan">
+        <p class="sum" aria-hidden="true"><span><span id="howmany"></span> <span id="who"></span> for <span id="howlong"></span> <span id="span"></span></span><span><span class="sign"><i>€
+$</i></span><span id="each"></span> <span id="per"></span></span></p>
+        <p class="vh" id="read" aria-live="polite"></p>
+        <p id="total"></p>
+        <div class="sets"><fieldset class="len"><legend>Months</legend><div class="seg"><b class="pill" id="lenpill"></b><div id="len"></div></div></fieldset><fieldset class="len"><legend>Currency</legend><div class="seg"><b class="pill" id="curpill"></b><div id="cur"></div></div></fieldset></div>
+        <ul class="rows" id="rows"></ul>
+        <div class="acts"><button class="btn" type="button" data-call="team">Book a call about this team</button><span class="note">One dot is one week of work.</span></div>
+      </div>
+    </div>
+    <div class="rates">
+      <div><h3>Every price, up front</h3><p>For one person for one month of full-time work. Tap a price to see that team.</p></div>
+      <div class="grid"><b class="pill" id="ratepill"></b><table id="rates"></table></div>
+    </div>
+  </div>
+</section>
+
+<section id="ways">
+  <div class="wrap">
+    <div class="head">
+      <h2>Three ways to work with us</h2>
+      <p>The filled circles are our people. The outlined circles are yours.</p>
+    </div>
+    <div class="ways" id="waylist"></div>
+  </div>
+</section>
+
+<section id="people">
+  <div class="wrap">
+    <div class="head">
+      <h2>The people who build it</h2>
+      <p>You talk to them directly, starting with the first call.</p>
+    </div>
+    <ul class="people" id="folk"></ul>
+    <p class="note">Placeholders. The real names, portraits and experience of your five people go here.</p>
+  </div>
+</section>
+
+<section class="offer" id="services" data-edge>
+  <div class="wrap">
+    <div class="head">
+      <h2>What we build</h2>
+      <p>From one missing skill to a complete product. Every service below has a specialist on the team.</p>
+    </div>
+    <ul class="serv" id="servlist"></ul>
+    <div class="head" id="technologies">
+      <h2>What we build with</h2>
+      <p>We pick the technology that fits your product and the people who will look after it later.</p>
+    </div>
+    <dl class="tech" id="techlist"></dl>
+  </div>
+</section>
+
+<section class="speed" id="speed" data-edge>
+  <div class="wrap">
+    <div class="head">
+      <h2>This page is a sample of our work</h2>
+      <p>Everything on it, animation included, takes <span id="kb">about 60 KB</span>. A single phone photo is often thirty times larger. The results below come from your own device, just now.</p>
+    </div>
+    <ul class="meters" id="meters"></ul>
+  </div>
+</section>
+
+<section class="acad" id="academy" data-edge>
+  <div class="wrap">
+    <div class="head">
+      <h2><span data-name>Tectellion</span> Academy</h2>
+      <p>Straight answers about cost, hiring and technology, written by the specialist who does that work. These are the first five lessons.</p>
+    </div>
+    <ul id="lessons"></ul>
+  </div>
+</section>
+
+<section class="end" id="start" data-edge>
+  <div class="wrap">
+    <h2>How we start</h2>
+    <ol class="steps">
+      <li><b aria-hidden="true">1</b><h3>Talk</h3><p>Tell us what you want to build. Half an hour is enough to see if we fit.</p></li>
+      <li><b aria-hidden="true">2</b><h3>Meet</h3><p>Interview the specialists we suggest. You decide who joins.</p></li>
+      <li><b aria-hidden="true">3</b><h3>Build</h3><p>They join your tools and your meetings, and take on the first task.</p></li>
+    </ol>
+    <div class="acts"><button class="btn" type="button" data-call>Book a call</button></div>
+    <p class="mega" aria-hidden="true" data-name id="mega">Tectellion</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="note">This is a design preview. The five roles and the prices are still to be confirmed. <a href="#top">Back to the top</a></p>
+  </div>
+</footer>
+
+<dialog id="call" aria-labelledby="callh">
+  <i id="sheet"></i>
+  <div id="callin">
+    <h2 id="callh">Book a call</h2>
+    <p id="callteam"></p>
+    <p>On the finished site, a calendar opens here and the visitor picks a time.</p>
+    <button class="btn" type="button" id="close">Close</button>
+  </div>
+</dialog>
+
+<script>
+__SCRIPT__
+</script>
+</body>
+</html>
